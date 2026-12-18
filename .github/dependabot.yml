@@ -5,12 +5,18 @@ updates:
   - package-ecosystem: bundler
     directory: "/"
     schedule:
-      interval: daily
-    open-pull-requests-limit: 10
+      interval: weekly
+    cooldown:
+      default-days: 5
+
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 5
 
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: weekly
-      time: '02:00'
-      timezone: 'Etc/UTC'

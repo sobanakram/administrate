@@ -1,5 +1,5 @@
 source "https://rubygems.org"
-ruby "4.0.0" unless ENV["CI"] && !ENV["DIFF_CHECK_APPRAISAL"]
+ruby "4.0.9" unless ENV["CI"] && !ENV["DIFF_CHECK_APPRAISAL"]
 
 gemspec
 
@@ -42,7 +42,6 @@ group :test do
   gem "launchy"
   gem "selenium-webdriver"
   gem "shoulda-matchers"
-  gem "timecop"
   gem "webmock"
   gem "webrick"
   gem "xpath", "3.2.0"
